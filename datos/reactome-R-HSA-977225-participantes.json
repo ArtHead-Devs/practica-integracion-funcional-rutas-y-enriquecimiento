@@ -1,0 +1,2833 @@
+[
+ {
+  "peDbId": 74016,
+  "displayName": "Ca2+ [cytosol]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   }
+  ]
+ },
+ {
+  "peDbId": 2980899,
+  "displayName": "CALB1 [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 51204,
+    "stId": "uniprot:P05937",
+    "identifier": "P05937",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05937 CALB1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05937"
+   }
+  ]
+ },
+ {
+  "peDbId": 8932611,
+  "displayName": "CALB1:4xCa2+ [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   },
+   {
+    "dbId": 51204,
+    "stId": "uniprot:P05937",
+    "identifier": "P05937",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05937 CALB1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05937"
+   }
+  ]
+ },
+ {
+  "peDbId": 976776,
+  "displayName": "Serum amyloid P-component homopentamer [extracellular region]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   },
+   {
+    "dbId": 64128,
+    "stId": "uniprot:P02743",
+    "identifier": "P02743",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02743 APCS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02743"
+   }
+  ]
+ },
+ {
+  "peDbId": 976787,
+  "displayName": "Serum amyloid P decamer [extracellular region]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   },
+   {
+    "dbId": 64128,
+    "stId": "uniprot:P02743",
+    "identifier": "P02743",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02743 APCS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02743"
+   }
+  ]
+ },
+ {
+  "peDbId": 5661162,
+  "displayName": "USPX9:SNCA [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 54644,
+    "stId": "uniprot:Q93008",
+    "identifier": "Q93008",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93008 USP9X",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93008"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658500,
+  "displayName": "SNCA [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   }
+  ]
+ },
+ {
+  "peDbId": 870499,
+  "displayName": "USP9X [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 54644,
+    "stId": "uniprot:Q93008",
+    "identifier": "Q93008",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93008 USP9X",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93008"
+   }
+  ]
+ },
+ {
+  "peDbId": 977175,
+  "displayName": "Amyloid fibril monomers [extracellular region]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 50810,
+    "stId": "uniprot:Q15582",
+    "identifier": "Q15582",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q15582 TGFBI",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q15582"
+   },
+   {
+    "dbId": 64296,
+    "stId": "uniprot:P04279",
+    "identifier": "P04279",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P04279 SEMG1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P04279"
+   },
+   {
+    "dbId": 144921,
+    "stId": "uniprot:P01258",
+    "identifier": "P01258",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01258 CALCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01258"
+   },
+   {
+    "dbId": 240941,
+    "stId": "uniprot:A1E959",
+    "identifier": "A1E959",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:A1E959 ODAM",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/A1E959"
+   },
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 62178,
+    "stId": "uniprot:P01236",
+    "identifier": "P01236",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01236 PRL",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01236"
+   },
+   {
+    "dbId": 59185,
+    "stId": "uniprot:Q08431",
+    "identifier": "Q08431",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q08431 MFGE8",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q08431"
+   },
+   {
+    "dbId": 57415,
+    "stId": "uniprot:P01308",
+    "identifier": "P01308",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01308 INS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01308"
+   },
+   {
+    "dbId": 56978,
+    "stId": "uniprot:P10997",
+    "identifier": "P10997",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P10997 IAPP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P10997"
+   },
+   {
+    "dbId": 49984,
+    "stId": "uniprot:P01160",
+    "identifier": "P01160",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01160 NPPA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01160"
+   },
+   {
+    "dbId": 66401,
+    "stId": "uniprot:P02788",
+    "identifier": "P02788",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02788 LTF",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02788"
+   },
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   },
+   {
+    "dbId": 57627,
+    "stId": "uniprot:Q9Y287",
+    "identifier": "Q9Y287",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y287 ITM2B",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y287"
+   },
+   {
+    "dbId": 50591,
+    "stId": "uniprot:P61769",
+    "identifier": "P61769",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61769 B2M",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61769"
+   },
+   {
+    "dbId": 55564,
+    "stId": "uniprot:P06396",
+    "identifier": "P06396",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06396 GSN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06396"
+   },
+   {
+    "dbId": 2455481,
+    "stId": "uniprot:P0DJI8",
+    "identifier": "P0DJI8",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0DJI8 SAA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0DJI8"
+   },
+   {
+    "dbId": 53331,
+    "stId": "uniprot:P01034",
+    "identifier": "P01034",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01034 CST3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01034"
+   },
+   {
+    "dbId": 54840,
+    "stId": "uniprot:P02671",
+    "identifier": "P02671",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02671 FGA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02671"
+   },
+   {
+    "dbId": 50098,
+    "stId": "uniprot:P06727",
+    "identifier": "P06727",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06727 APOA4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06727"
+   },
+   {
+    "dbId": 66545,
+    "stId": "uniprot:P02766",
+    "identifier": "P02766",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02766 TTR",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02766"
+   },
+   {
+    "dbId": 58841,
+    "stId": "uniprot:P61626",
+    "identifier": "P61626",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61626 LYZ",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61626"
+   },
+   {
+    "dbId": 50094,
+    "stId": "uniprot:P02647",
+    "identifier": "P02647",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02647 APOA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02647"
+   }
+  ]
+ },
+ {
+  "peDbId": 977144,
+  "displayName": "Amyloid fibril main peptide chains [extracellular region]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 54840,
+    "stId": "uniprot:P02671",
+    "identifier": "P02671",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02671 FGA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02671"
+   },
+   {
+    "dbId": 58841,
+    "stId": "uniprot:P61626",
+    "identifier": "P61626",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61626 LYZ",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61626"
+   },
+   {
+    "dbId": 50094,
+    "stId": "uniprot:P02647",
+    "identifier": "P02647",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02647 APOA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02647"
+   },
+   {
+    "dbId": 50098,
+    "stId": "uniprot:P06727",
+    "identifier": "P06727",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06727 APOA4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06727"
+   },
+   {
+    "dbId": 55564,
+    "stId": "uniprot:P06396",
+    "identifier": "P06396",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06396 GSN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06396"
+   },
+   {
+    "dbId": 53331,
+    "stId": "uniprot:P01034",
+    "identifier": "P01034",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01034 CST3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01034"
+   },
+   {
+    "dbId": 57627,
+    "stId": "uniprot:Q9Y287",
+    "identifier": "Q9Y287",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y287 ITM2B",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y287"
+   },
+   {
+    "dbId": 2455481,
+    "stId": "uniprot:P0DJI8",
+    "identifier": "P0DJI8",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0DJI8 SAA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0DJI8"
+   },
+   {
+    "dbId": 50591,
+    "stId": "uniprot:P61769",
+    "identifier": "P61769",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61769 B2M",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61769"
+   },
+   {
+    "dbId": 66545,
+    "stId": "uniprot:P02766",
+    "identifier": "P02766",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02766 TTR",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02766"
+   },
+   {
+    "dbId": 62178,
+    "stId": "uniprot:P01236",
+    "identifier": "P01236",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01236 PRL",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01236"
+   },
+   {
+    "dbId": 240941,
+    "stId": "uniprot:A1E959",
+    "identifier": "A1E959",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:A1E959 ODAM",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/A1E959"
+   },
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   },
+   {
+    "dbId": 66401,
+    "stId": "uniprot:P02788",
+    "identifier": "P02788",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02788 LTF",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02788"
+   },
+   {
+    "dbId": 49984,
+    "stId": "uniprot:P01160",
+    "identifier": "P01160",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01160 NPPA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01160"
+   },
+   {
+    "dbId": 59185,
+    "stId": "uniprot:Q08431",
+    "identifier": "Q08431",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q08431 MFGE8",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q08431"
+   },
+   {
+    "dbId": 64296,
+    "stId": "uniprot:P04279",
+    "identifier": "P04279",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P04279 SEMG1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P04279"
+   },
+   {
+    "dbId": 50810,
+    "stId": "uniprot:Q15582",
+    "identifier": "Q15582",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q15582 TGFBI",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q15582"
+   },
+   {
+    "dbId": 56978,
+    "stId": "uniprot:P10997",
+    "identifier": "P10997",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P10997 IAPP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P10997"
+   },
+   {
+    "dbId": 144921,
+    "stId": "uniprot:P01258",
+    "identifier": "P01258",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01258 CALCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01258"
+   },
+   {
+    "dbId": 57415,
+    "stId": "uniprot:P01308",
+    "identifier": "P01308",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01308 INS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01308"
+   },
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010036,
+  "displayName": "ADAM10:Zn2+:TSPANs [plasma membrane]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114751,
+    "stId": "chebi:29105",
+    "identifier": "29105",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "zinc(2+) [ChEBI:29105]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105"
+   },
+   {
+    "dbId": 49666,
+    "stId": "uniprot:O14672",
+    "identifier": "O14672",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14672 ADAM10",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14672"
+   },
+   {
+    "dbId": 252901,
+    "stId": "uniprot:Q86UF1",
+    "identifier": "Q86UF1",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q86UF1 TSPAN33",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q86UF1"
+   },
+   {
+    "dbId": 66207,
+    "stId": "uniprot:O95858",
+    "identifier": "O95858",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O95858 TSPAN15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O95858"
+   },
+   {
+    "dbId": 252883,
+    "stId": "uniprot:Q8NG11",
+    "identifier": "Q8NG11",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8NG11 TSPAN14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8NG11"
+   },
+   {
+    "dbId": 65588,
+    "stId": "uniprot:P62079",
+    "identifier": "P62079",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62079 TSPAN5",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62079"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010038,
+  "displayName": "APP(18-770) [plasma membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010028,
+  "displayName": "APP(688-770) [plasma membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010033,
+  "displayName": "APP(18-687) [extracellular region]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 5333629,
+  "displayName": "SNCAIP [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   }
+  ]
+ },
+ {
+  "peDbId": 5667115,
+  "displayName": "SIAH1, SIAH2 [cytosol]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 153891,
+    "stId": "uniprot:O43255",
+    "identifier": "O43255",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O43255 SIAH2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O43255"
+   },
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658551,
+  "displayName": "SIAH1, SIAH2:SNCAIP [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   },
+   {
+    "dbId": 153891,
+    "stId": "uniprot:O43255",
+    "identifier": "O43255",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O43255 SIAH2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O43255"
+   },
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010062,
+  "displayName": "gamma-secretase complex [endosome membrane]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 98017,
+    "stId": "uniprot:Q9NZ42",
+    "identifier": "Q9NZ42",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9NZ42 PSENEN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9NZ42"
+   },
+   {
+    "dbId": 412441,
+    "stId": "uniprot:Q92542",
+    "identifier": "Q92542",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q92542 NCSTN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q92542"
+   },
+   {
+    "dbId": 412662,
+    "stId": "uniprot:Q96BI3",
+    "identifier": "Q96BI3",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q96BI3 APH1A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q96BI3"
+   },
+   {
+    "dbId": 85084,
+    "stId": "uniprot:Q8WW43",
+    "identifier": "Q8WW43",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8WW43 APH1B",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8WW43"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010082,
+  "displayName": "APP(672-770) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783333,
+  "displayName": "APP(672-711) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783331,
+  "displayName": "APP(712-770) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692993,
+  "displayName": "APP(672-713) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783325,
+  "displayName": "APP(714-770) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 5689096,
+  "displayName": "PolyUb [cytosol]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 937481,
+    "stId": "uniprot:P0CG47",
+    "identifier": "P0CG47",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG47 UBB",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG47"
+   },
+   {
+    "dbId": 937372,
+    "stId": "uniprot:P0CG48",
+    "identifier": "P0CG48",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG48 UBC",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG48"
+   },
+   {
+    "dbId": 72475,
+    "stId": "uniprot:P62987",
+    "identifier": "P62987",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62987 UBA52",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62987"
+   },
+   {
+    "dbId": 72362,
+    "stId": "uniprot:P62979",
+    "identifier": "P62979",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62979 RPS27A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62979"
+   }
+  ]
+ },
+ {
+  "peDbId": 5667104,
+  "displayName": "PolyUb-SNCAIP [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   }
+  ]
+ },
+ {
+  "peDbId": 5667110,
+  "displayName": "SNCAIP-1A [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 5667106,
+    "stId": "uniprot:Q9Y6H5-2",
+    "identifier": "Q9Y6H5-2",
+    "schemaClass": "ReferenceIsoform",
+    "displayName": "UniProt:Q9Y6H5-2 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5-2"
+   }
+  ]
+ },
+ {
+  "peDbId": 5660754,
+  "displayName": "Ub-SNCA [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   }
+  ]
+ },
+ {
+  "peDbId": 5661158,
+  "displayName": "USP9X:Ub-SNCA [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 54644,
+    "stId": "uniprot:Q93008",
+    "identifier": "Q93008",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93008 USP9X",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93008"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693106,
+  "displayName": "7K-BACE1(46-501) [Golgi-associated vesicle lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 2022884,
+  "displayName": "H2O [Golgi lumen]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 114728,
+    "stId": "chebi:15377",
+    "identifier": "15377",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "water [ChEBI:15377]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15377"
+   }
+  ]
+ },
+ {
+  "peDbId": 2022890,
+  "displayName": "CH3COO- [Golgi lumen]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 1163062,
+    "stId": "chebi:30089",
+    "identifier": "30089",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "acetate [ChEBI:30089]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30089"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693105,
+  "displayName": "BACE1(46-501) [Golgi-associated vesicle lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658565,
+  "displayName": "PARK2:SNCAIP [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 152444,
+    "stId": "uniprot:O60260",
+    "identifier": "O60260",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O60260 PRKN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O60260"
+   },
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   }
+  ]
+ },
+ {
+  "peDbId": 450152,
+  "displayName": "K63polyUb [cytosol]",
+  "schemaClass": "Polymer",
+  "refEntities": [
+   {
+    "dbId": 72362,
+    "stId": "uniprot:P62979",
+    "identifier": "P62979",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62979 RPS27A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62979"
+   },
+   {
+    "dbId": 937372,
+    "stId": "uniprot:P0CG48",
+    "identifier": "P0CG48",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG48 UBC",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG48"
+   },
+   {
+    "dbId": 937481,
+    "stId": "uniprot:P0CG47",
+    "identifier": "P0CG47",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG47 UBB",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG47"
+   },
+   {
+    "dbId": 72475,
+    "stId": "uniprot:P62987",
+    "identifier": "P62987",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62987 UBA52",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62987"
+   }
+  ]
+ },
+ {
+  "peDbId": 5667114,
+  "displayName": "K63Ub-SNCAIP [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658571,
+  "displayName": "SNCAs [cytosol]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658520,
+  "displayName": "SNCAIP:SNCAs [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 65434,
+    "stId": "uniprot:Q9Y6H5",
+    "identifier": "Q9Y6H5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y6H5 SNCAIP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y6H5"
+   },
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   }
+  ]
+ },
+ {
+  "peDbId": 5229077,
+  "displayName": "APP(18-770) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692996,
+  "displayName": "NAT8, 8B [endoplasmic reticulum membrane]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 238718,
+    "stId": "uniprot:Q9UHF3",
+    "identifier": "Q9UHF3",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UHF3 NAT8B",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UHF3"
+   },
+   {
+    "dbId": 238721,
+    "stId": "uniprot:Q9UHE5",
+    "identifier": "Q9UHE5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UHE5 NAT8",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UHE5"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783328,
+  "displayName": "Ac-CoA [endoplasmic reticulum lumen]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 9735742,
+    "stId": "chebi:57288",
+    "identifier": "57288",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "acetyl-CoA(4-) [ChEBI:57288]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57288"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783326,
+  "displayName": "BACE1 [endoplasmic reticulum lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 162743,
+  "displayName": "CoA-SH [endoplasmic reticulum lumen]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 9735744,
+    "stId": "chebi:57287",
+    "identifier": "57287",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "coenzyme A(4-) [ChEBI:57287]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:57287"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693006,
+  "displayName": "7K-BACE1 [endoplasmic reticulum lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 74112,
+  "displayName": "Ca2+ [extracellular region]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   }
+  ]
+ },
+ {
+  "peDbId": 976737,
+  "displayName": "APCS(20-223) [extracellular region]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 64128,
+    "stId": "uniprot:P02743",
+    "identifier": "P02743",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02743 APCS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02743"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692928,
+  "displayName": "BACE1:GGA1,2,3 [plasma membrane]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   },
+   {
+    "dbId": 55590,
+    "stId": "uniprot:Q9UJY5",
+    "identifier": "Q9UJY5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UJY5 GGA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UJY5"
+   },
+   {
+    "dbId": 55594,
+    "stId": "uniprot:Q9NZ52",
+    "identifier": "Q9NZ52",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9NZ52 GGA3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9NZ52"
+   },
+   {
+    "dbId": 55592,
+    "stId": "uniprot:Q9UJY4",
+    "identifier": "Q9UJY4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UJY4 GGA2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UJY4"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692942,
+  "displayName": "BACE1 [endosome membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692940,
+  "displayName": "GGA1,2,3 [endosome membrane]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 55590,
+    "stId": "uniprot:Q9UJY5",
+    "identifier": "Q9UJY5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UJY5 GGA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UJY5"
+   },
+   {
+    "dbId": 55594,
+    "stId": "uniprot:Q9NZ52",
+    "identifier": "Q9NZ52",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9NZ52 GGA3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9NZ52"
+   },
+   {
+    "dbId": 55592,
+    "stId": "uniprot:Q9UJY4",
+    "identifier": "Q9UJY4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9UJY4 GGA2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9UJY4"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693003,
+  "displayName": "APP(18-671) [endosome lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693095,
+  "displayName": "7K-BACE1 [Golgi-associated vesicle lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 201579,
+  "displayName": "PRKN [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 152444,
+    "stId": "uniprot:O60260",
+    "identifier": "O60260",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O60260 PRKN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O60260"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658557,
+  "displayName": "SIAH1,SIAH2:UBE2L6:Ubiquitin [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 66745,
+    "stId": "uniprot:O14933",
+    "identifier": "O14933",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14933 UBE2L6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14933"
+   },
+   {
+    "dbId": 937372,
+    "stId": "uniprot:P0CG48",
+    "identifier": "P0CG48",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG48 UBC",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG48"
+   },
+   {
+    "dbId": 937481,
+    "stId": "uniprot:P0CG47",
+    "identifier": "P0CG47",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG47 UBB",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG47"
+   },
+   {
+    "dbId": 72475,
+    "stId": "uniprot:P62987",
+    "identifier": "P62987",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62987 UBA52",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62987"
+   },
+   {
+    "dbId": 72362,
+    "stId": "uniprot:P62979",
+    "identifier": "P62979",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62979 RPS27A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62979"
+   },
+   {
+    "dbId": 153891,
+    "stId": "uniprot:O43255",
+    "identifier": "O43255",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O43255 SIAH2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O43255"
+   },
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 5658558,
+  "displayName": "SIAH1,SIAH2:UBE2L6:Ubiquitin:SNCA [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 66745,
+    "stId": "uniprot:O14933",
+    "identifier": "O14933",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14933 UBE2L6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14933"
+   },
+   {
+    "dbId": 937372,
+    "stId": "uniprot:P0CG48",
+    "identifier": "P0CG48",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG48 UBC",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG48"
+   },
+   {
+    "dbId": 937481,
+    "stId": "uniprot:P0CG47",
+    "identifier": "P0CG47",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG47 UBB",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG47"
+   },
+   {
+    "dbId": 72475,
+    "stId": "uniprot:P62987",
+    "identifier": "P62987",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62987 UBA52",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62987"
+   },
+   {
+    "dbId": 72362,
+    "stId": "uniprot:P62979",
+    "identifier": "P62979",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62979 RPS27A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62979"
+   },
+   {
+    "dbId": 153891,
+    "stId": "uniprot:O43255",
+    "identifier": "O43255",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O43255 SIAH2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O43255"
+   },
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 8871479,
+  "displayName": "SORL1:APP(18-770) [endosome lumen]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 64844,
+    "stId": "uniprot:Q92673",
+    "identifier": "Q92673",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q92673 SORL1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q92673"
+   },
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 8871505,
+  "displayName": "SORL1:APP(18-770) [Golgi lumen]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 64844,
+    "stId": "uniprot:Q92673",
+    "identifier": "Q92673",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q92673 SORL1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q92673"
+   },
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010068,
+  "displayName": "ADAM10:Zn2+:TSPANs [endoplasmic reticulum lumen]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114751,
+    "stId": "chebi:29105",
+    "identifier": "29105",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "zinc(2+) [ChEBI:29105]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105"
+   },
+   {
+    "dbId": 49666,
+    "stId": "uniprot:O14672",
+    "identifier": "O14672",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14672 ADAM10",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14672"
+   },
+   {
+    "dbId": 65588,
+    "stId": "uniprot:P62079",
+    "identifier": "P62079",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62079 TSPAN5",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62079"
+   },
+   {
+    "dbId": 252883,
+    "stId": "uniprot:Q8NG11",
+    "identifier": "Q8NG11",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8NG11 TSPAN14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8NG11"
+   },
+   {
+    "dbId": 66207,
+    "stId": "uniprot:O95858",
+    "identifier": "O95858",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O95858 TSPAN15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O95858"
+   },
+   {
+    "dbId": 252901,
+    "stId": "uniprot:Q86UF1",
+    "identifier": "Q86UF1",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q86UF1 TSPAN33",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q86UF1"
+   }
+  ]
+ },
+ {
+  "peDbId": 977180,
+  "displayName": "GAG [plasma membrane]",
+  "schemaClass": "SimpleEntity",
+  "refEntities": [
+   {
+    "dbId": 977192,
+    "stId": "chebi:18085",
+    "identifier": "18085",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "glycosaminoglycan [ChEBI:18085]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18085"
+   }
+  ]
+ },
+ {
+  "peDbId": 9711070,
+  "displayName": "APOE-4 [extracellular region]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50124,
+    "stId": "uniprot:P02649",
+    "identifier": "P02649",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02649 APOE",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02649"
+   }
+  ]
+ },
+ {
+  "peDbId": 1011570,
+  "displayName": "HSPG2(22-4391) [extracellular region]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 61584,
+    "stId": "uniprot:P98160",
+    "identifier": "P98160",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P98160 HSPG2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P98160"
+   }
+  ]
+ },
+ {
+  "peDbId": 977084,
+  "displayName": "Amyloid fibrils [plasma membrane]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 977192,
+    "stId": "chebi:18085",
+    "identifier": "18085",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "glycosaminoglycan [ChEBI:18085]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18085"
+   },
+   {
+    "dbId": 54840,
+    "stId": "uniprot:P02671",
+    "identifier": "P02671",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02671 FGA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02671"
+   },
+   {
+    "dbId": 58841,
+    "stId": "uniprot:P61626",
+    "identifier": "P61626",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61626 LYZ",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61626"
+   },
+   {
+    "dbId": 50094,
+    "stId": "uniprot:P02647",
+    "identifier": "P02647",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02647 APOA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02647"
+   },
+   {
+    "dbId": 50098,
+    "stId": "uniprot:P06727",
+    "identifier": "P06727",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06727 APOA4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06727"
+   },
+   {
+    "dbId": 55564,
+    "stId": "uniprot:P06396",
+    "identifier": "P06396",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06396 GSN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06396"
+   },
+   {
+    "dbId": 53331,
+    "stId": "uniprot:P01034",
+    "identifier": "P01034",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01034 CST3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01034"
+   },
+   {
+    "dbId": 57627,
+    "stId": "uniprot:Q9Y287",
+    "identifier": "Q9Y287",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q9Y287 ITM2B",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q9Y287"
+   },
+   {
+    "dbId": 2455481,
+    "stId": "uniprot:P0DJI8",
+    "identifier": "P0DJI8",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0DJI8 SAA1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0DJI8"
+   },
+   {
+    "dbId": 50591,
+    "stId": "uniprot:P61769",
+    "identifier": "P61769",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P61769 B2M",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P61769"
+   },
+   {
+    "dbId": 66545,
+    "stId": "uniprot:P02766",
+    "identifier": "P02766",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02766 TTR",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02766"
+   },
+   {
+    "dbId": 62178,
+    "stId": "uniprot:P01236",
+    "identifier": "P01236",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01236 PRL",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01236"
+   },
+   {
+    "dbId": 240941,
+    "stId": "uniprot:A1E959",
+    "identifier": "A1E959",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:A1E959 ODAM",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/A1E959"
+   },
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   },
+   {
+    "dbId": 66401,
+    "stId": "uniprot:P02788",
+    "identifier": "P02788",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02788 LTF",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02788"
+   },
+   {
+    "dbId": 49984,
+    "stId": "uniprot:P01160",
+    "identifier": "P01160",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01160 NPPA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01160"
+   },
+   {
+    "dbId": 59185,
+    "stId": "uniprot:Q08431",
+    "identifier": "Q08431",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q08431 MFGE8",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q08431"
+   },
+   {
+    "dbId": 64296,
+    "stId": "uniprot:P04279",
+    "identifier": "P04279",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P04279 SEMG1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P04279"
+   },
+   {
+    "dbId": 50810,
+    "stId": "uniprot:Q15582",
+    "identifier": "Q15582",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q15582 TGFBI",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q15582"
+   },
+   {
+    "dbId": 56978,
+    "stId": "uniprot:P10997",
+    "identifier": "P10997",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P10997 IAPP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P10997"
+   },
+   {
+    "dbId": 144921,
+    "stId": "uniprot:P01258",
+    "identifier": "P01258",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01258 CALCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01258"
+   },
+   {
+    "dbId": 57415,
+    "stId": "uniprot:P01308",
+    "identifier": "P01308",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P01308 INS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P01308"
+   },
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   },
+   {
+    "dbId": 64128,
+    "stId": "uniprot:P02743",
+    "identifier": "P02743",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02743 APCS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02743"
+   },
+   {
+    "dbId": 50124,
+    "stId": "uniprot:P02649",
+    "identifier": "P02649",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02649 APOE",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02649"
+   },
+   {
+    "dbId": 61584,
+    "stId": "uniprot:P98160",
+    "identifier": "P98160",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P98160 HSPG2",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P98160"
+   }
+  ]
+ },
+ {
+  "peDbId": 5692933,
+  "displayName": "BACE1(46-501) [plasma membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 157049,
+  "displayName": "FURIN [Golgi membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 55032,
+    "stId": "uniprot:P09958",
+    "identifier": "P09958",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P09958 FURIN",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P09958"
+   }
+  ]
+ },
+ {
+  "peDbId": 5693069,
+  "displayName": "BACE1(22-45) [Golgi-associated vesicle lumen]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 50659,
+    "stId": "uniprot:P56817",
+    "identifier": "P56817",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P56817 BACE1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P56817"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010108,
+  "displayName": "ADAM10:Zn2+ [endoplasmic reticulum lumen]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114751,
+    "stId": "chebi:29105",
+    "identifier": "29105",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "zinc(2+) [ChEBI:29105]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29105"
+   },
+   {
+    "dbId": 49666,
+    "stId": "uniprot:O14672",
+    "identifier": "O14672",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14672 ADAM10",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14672"
+   }
+  ]
+ },
+ {
+  "peDbId": 9010102,
+  "displayName": "TSPANs [endoplasmic reticulum lumen]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 65588,
+    "stId": "uniprot:P62079",
+    "identifier": "P62079",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62079 TSPAN5",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62079"
+   },
+   {
+    "dbId": 252883,
+    "stId": "uniprot:Q8NG11",
+    "identifier": "Q8NG11",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8NG11 TSPAN14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8NG11"
+   },
+   {
+    "dbId": 66207,
+    "stId": "uniprot:O95858",
+    "identifier": "O95858",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O95858 TSPAN15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O95858"
+   },
+   {
+    "dbId": 252901,
+    "stId": "uniprot:Q86UF1",
+    "identifier": "Q86UF1",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q86UF1 TSPAN33",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q86UF1"
+   }
+  ]
+ },
+ {
+  "peDbId": 5660743,
+  "displayName": "SIAH1:UBE2L6:Ub-SNCA [cytosol]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 66745,
+    "stId": "uniprot:O14933",
+    "identifier": "O14933",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14933 UBE2L6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14933"
+   },
+   {
+    "dbId": 65462,
+    "stId": "uniprot:P37840",
+    "identifier": "P37840",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P37840 SNCA",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P37840"
+   },
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 977589,
+  "displayName": "Double-stranded DNA and chromatin [extracellular region]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 114961,
+    "stId": "chebi:16991",
+    "identifier": "16991",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "deoxyribonucleic acid [ChEBI:16991]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16991"
+   },
+   {
+    "dbId": 148294,
+    "stId": "uniprot:Q96A08",
+    "identifier": "Q96A08",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q96A08 H2BC1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q96A08"
+   },
+   {
+    "dbId": 56180,
+    "stId": "uniprot:Q93079",
+    "identifier": "Q93079",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93079 H2BC9",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93079"
+   },
+   {
+    "dbId": 56170,
+    "stId": "uniprot:Q99880",
+    "identifier": "Q99880",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99880 H2BC13",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99880"
+   },
+   {
+    "dbId": 148293,
+    "stId": "uniprot:O60814",
+    "identifier": "O60814",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O60814 H2BC12",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O60814"
+   },
+   {
+    "dbId": 148296,
+    "stId": "uniprot:Q8N257",
+    "identifier": "Q8N257",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8N257 H2BC26",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8N257"
+   },
+   {
+    "dbId": 56186,
+    "stId": "uniprot:Q16778",
+    "identifier": "Q16778",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q16778 H2BC21",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q16778"
+   },
+   {
+    "dbId": 56176,
+    "stId": "uniprot:P33778",
+    "identifier": "P33778",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P33778 H2BC3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P33778"
+   },
+   {
+    "dbId": 56164,
+    "stId": "uniprot:P62807",
+    "identifier": "P62807",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62807 H2BC4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62807"
+   },
+   {
+    "dbId": 56188,
+    "stId": "uniprot:P06899",
+    "identifier": "P06899",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06899 H2BC11",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06899"
+   },
+   {
+    "dbId": 56174,
+    "stId": "uniprot:Q99879",
+    "identifier": "Q99879",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99879 H2BC14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99879"
+   },
+   {
+    "dbId": 56168,
+    "stId": "uniprot:P58876",
+    "identifier": "P58876",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P58876 H2BC5",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P58876"
+   },
+   {
+    "dbId": 56172,
+    "stId": "uniprot:Q99877",
+    "identifier": "Q99877",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99877 H2BC15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99877"
+   },
+   {
+    "dbId": 56190,
+    "stId": "uniprot:P57053",
+    "identifier": "P57053",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P57053 H2BC12L",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P57053"
+   },
+   {
+    "dbId": 56184,
+    "stId": "uniprot:P23527",
+    "identifier": "P23527",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P23527 H2BC17",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P23527"
+   },
+   {
+    "dbId": 56152,
+    "stId": "uniprot:P16104",
+    "identifier": "P16104",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P16104 H2AX",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P16104"
+   },
+   {
+    "dbId": 56148,
+    "stId": "uniprot:Q16777",
+    "identifier": "Q16777",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q16777 H2AC20",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q16777"
+   },
+   {
+    "dbId": 56140,
+    "stId": "uniprot:Q93077",
+    "identifier": "Q93077",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93077 H2AC6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93077"
+   },
+   {
+    "dbId": 231437,
+    "stId": "uniprot:P0C0S5",
+    "identifier": "P0C0S5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0C0S5 H2AZ1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0C0S5"
+   },
+   {
+    "dbId": 231427,
+    "stId": "uniprot:P0C5Y9",
+    "identifier": "P0C5Y9",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0C5Y9 H2AB1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0C5Y9"
+   },
+   {
+    "dbId": 56134,
+    "stId": "uniprot:Q99878",
+    "identifier": "Q99878",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99878 H2AC14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99878"
+   },
+   {
+    "dbId": 56136,
+    "stId": "uniprot:P20671",
+    "identifier": "P20671",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P20671 H2AC7",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P20671"
+   },
+   {
+    "dbId": 56142,
+    "stId": "uniprot:P04908",
+    "identifier": "P04908",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P04908 H2AC4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P04908"
+   },
+   {
+    "dbId": 231418,
+    "stId": "uniprot:Q6FI13",
+    "identifier": "Q6FI13",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q6FI13 H2AC18",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q6FI13"
+   },
+   {
+    "dbId": 355448,
+    "stId": "uniprot:P84243",
+    "identifier": "P84243",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P84243 H3-3A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P84243"
+   },
+   {
+    "dbId": 355447,
+    "stId": "uniprot:Q71DI3",
+    "identifier": "Q71DI3",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q71DI3 H3C15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q71DI3"
+   },
+   {
+    "dbId": 355446,
+    "stId": "uniprot:P68431",
+    "identifier": "P68431",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P68431 H3C1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P68431"
+   },
+   {
+    "dbId": 355449,
+    "stId": "uniprot:P62805",
+    "identifier": "P62805",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62805 H4C1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62805"
+   }
+  ]
+ },
+ {
+  "peDbId": 977223,
+  "displayName": "Serum amyloid P-component pentamer:Double-stranded DNA [extracellular region]",
+  "schemaClass": "Complex",
+  "refEntities": [
+   {
+    "dbId": 114768,
+    "stId": "chebi:29108",
+    "identifier": "29108",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "calcium(2+) [ChEBI:29108]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29108"
+   },
+   {
+    "dbId": 64128,
+    "stId": "uniprot:P02743",
+    "identifier": "P02743",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P02743 APCS",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P02743"
+   },
+   {
+    "dbId": 114961,
+    "stId": "chebi:16991",
+    "identifier": "16991",
+    "schemaClass": "ReferenceMolecule",
+    "displayName": "deoxyribonucleic acid [ChEBI:16991]",
+    "icon": "SimpleEntity",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16991"
+   },
+   {
+    "dbId": 148294,
+    "stId": "uniprot:Q96A08",
+    "identifier": "Q96A08",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q96A08 H2BC1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q96A08"
+   },
+   {
+    "dbId": 56180,
+    "stId": "uniprot:Q93079",
+    "identifier": "Q93079",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93079 H2BC9",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93079"
+   },
+   {
+    "dbId": 56170,
+    "stId": "uniprot:Q99880",
+    "identifier": "Q99880",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99880 H2BC13",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99880"
+   },
+   {
+    "dbId": 148293,
+    "stId": "uniprot:O60814",
+    "identifier": "O60814",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O60814 H2BC12",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O60814"
+   },
+   {
+    "dbId": 148296,
+    "stId": "uniprot:Q8N257",
+    "identifier": "Q8N257",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8N257 H2BC26",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8N257"
+   },
+   {
+    "dbId": 56186,
+    "stId": "uniprot:Q16778",
+    "identifier": "Q16778",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q16778 H2BC21",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q16778"
+   },
+   {
+    "dbId": 56176,
+    "stId": "uniprot:P33778",
+    "identifier": "P33778",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P33778 H2BC3",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P33778"
+   },
+   {
+    "dbId": 56164,
+    "stId": "uniprot:P62807",
+    "identifier": "P62807",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62807 H2BC4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62807"
+   },
+   {
+    "dbId": 56188,
+    "stId": "uniprot:P06899",
+    "identifier": "P06899",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P06899 H2BC11",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P06899"
+   },
+   {
+    "dbId": 56174,
+    "stId": "uniprot:Q99879",
+    "identifier": "Q99879",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99879 H2BC14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99879"
+   },
+   {
+    "dbId": 56168,
+    "stId": "uniprot:P58876",
+    "identifier": "P58876",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P58876 H2BC5",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P58876"
+   },
+   {
+    "dbId": 56172,
+    "stId": "uniprot:Q99877",
+    "identifier": "Q99877",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99877 H2BC15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99877"
+   },
+   {
+    "dbId": 56190,
+    "stId": "uniprot:P57053",
+    "identifier": "P57053",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P57053 H2BC12L",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P57053"
+   },
+   {
+    "dbId": 56184,
+    "stId": "uniprot:P23527",
+    "identifier": "P23527",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P23527 H2BC17",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P23527"
+   },
+   {
+    "dbId": 56152,
+    "stId": "uniprot:P16104",
+    "identifier": "P16104",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P16104 H2AX",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P16104"
+   },
+   {
+    "dbId": 56148,
+    "stId": "uniprot:Q16777",
+    "identifier": "Q16777",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q16777 H2AC20",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q16777"
+   },
+   {
+    "dbId": 56140,
+    "stId": "uniprot:Q93077",
+    "identifier": "Q93077",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q93077 H2AC6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q93077"
+   },
+   {
+    "dbId": 231437,
+    "stId": "uniprot:P0C0S5",
+    "identifier": "P0C0S5",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0C0S5 H2AZ1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0C0S5"
+   },
+   {
+    "dbId": 231427,
+    "stId": "uniprot:P0C5Y9",
+    "identifier": "P0C5Y9",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0C5Y9 H2AB1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0C5Y9"
+   },
+   {
+    "dbId": 56134,
+    "stId": "uniprot:Q99878",
+    "identifier": "Q99878",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q99878 H2AC14",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q99878"
+   },
+   {
+    "dbId": 56136,
+    "stId": "uniprot:P20671",
+    "identifier": "P20671",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P20671 H2AC7",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P20671"
+   },
+   {
+    "dbId": 56142,
+    "stId": "uniprot:P04908",
+    "identifier": "P04908",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P04908 H2AC4",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P04908"
+   },
+   {
+    "dbId": 231418,
+    "stId": "uniprot:Q6FI13",
+    "identifier": "Q6FI13",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q6FI13 H2AC18",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q6FI13"
+   },
+   {
+    "dbId": 355448,
+    "stId": "uniprot:P84243",
+    "identifier": "P84243",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P84243 H3-3A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P84243"
+   },
+   {
+    "dbId": 355447,
+    "stId": "uniprot:Q71DI3",
+    "identifier": "Q71DI3",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q71DI3 H3C15",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q71DI3"
+   },
+   {
+    "dbId": 355446,
+    "stId": "uniprot:P68431",
+    "identifier": "P68431",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P68431 H3C1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P68431"
+   },
+   {
+    "dbId": 355449,
+    "stId": "uniprot:P62805",
+    "identifier": "P62805",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62805 H4C1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62805"
+   }
+  ]
+ },
+ {
+  "peDbId": 113595,
+  "displayName": "Ub [cytosol]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 937372,
+    "stId": "uniprot:P0CG48",
+    "identifier": "P0CG48",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG48 UBC",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG48"
+   },
+   {
+    "dbId": 937481,
+    "stId": "uniprot:P0CG47",
+    "identifier": "P0CG47",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P0CG47 UBB",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P0CG47"
+   },
+   {
+    "dbId": 72475,
+    "stId": "uniprot:P62987",
+    "identifier": "P62987",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62987 UBA52",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62987"
+   },
+   {
+    "dbId": 72362,
+    "stId": "uniprot:P62979",
+    "identifier": "P62979",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P62979 RPS27A",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P62979"
+   }
+  ]
+ },
+ {
+  "peDbId": 6783330,
+  "displayName": "APP(672-713), APP(672-711) [endosome lumen]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 976800,
+  "displayName": "APP(672-713), APP(672-711) [extracellular region]",
+  "schemaClass": "DefinedSet",
+  "refEntities": [
+   {
+    "dbId": 69781,
+    "stId": "uniprot:P05067",
+    "identifier": "P05067",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:P05067 APP",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/P05067"
+   }
+  ]
+ },
+ {
+  "peDbId": 936014,
+  "displayName": "UBE2L6 [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 66745,
+    "stId": "uniprot:O14933",
+    "identifier": "O14933",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:O14933 UBE2L6",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/O14933"
+   }
+  ]
+ },
+ {
+  "peDbId": 374563,
+  "displayName": "SIAH1 [cytosol]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 153922,
+    "stId": "uniprot:Q8IUQ4",
+    "identifier": "Q8IUQ4",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q8IUQ4 SIAH1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q8IUQ4"
+   }
+  ]
+ },
+ {
+  "peDbId": 8871475,
+  "displayName": "SORL1 [endosome membrane]",
+  "schemaClass": "EntityWithAccessionedSequence",
+  "refEntities": [
+   {
+    "dbId": 64844,
+    "stId": "uniprot:Q92673",
+    "identifier": "Q92673",
+    "schemaClass": "ReferenceGeneProduct",
+    "displayName": "UniProt:Q92673 SORL1",
+    "icon": "EntityWithAccessionedSequence",
+    "url": "http://purl.uniprot.org/uniprot/Q92673"
+   }
+  ]
+ }
+]

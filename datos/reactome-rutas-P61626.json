@@ -1,0 +1,61 @@
+[
+ {
+  "dbId": 6798695,
+  "displayName": "Neutrophil degranulation",
+  "stId": "R-HSA-6798695",
+  "stIdVersion": "R-HSA-6798695.3",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Neutrophil degranulation"
+  ],
+  "releaseDate": "2016-09-19",
+  "speciesName": "Homo sapiens",
+  "doi": "10.3180/R-HSA-6798695.1",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 6803157,
+  "displayName": "Antimicrobial peptides",
+  "stId": "R-HSA-6803157",
+  "stIdVersion": "R-HSA-6803157.4",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 4,
+  "name": [
+   "Antimicrobial peptides"
+  ],
+  "releaseDate": "2016-09-19",
+  "speciesName": "Homo sapiens",
+  "doi": "10.3180/R-HSA-6803157.1",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2018-12-13",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 977225,
+  "displayName": "Amyloid fiber formation",
+  "stId": "R-HSA-977225",
+  "stIdVersion": "R-HSA-977225.8",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Amyloid fiber formation"
+  ],
+  "releaseDate": "2011-06-14",
+  "speciesName": "Homo sapiens",
+  "doi": "10.3180/r-hsa-977225.3",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2021-03-24",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ }
+]
