@@ -8,7 +8,7 @@ El enunciado está en [`enunciado.md`](enunciado.md).
 
 ```
 .
-├── ejercicios.ipynb       Cuaderno con los cuatro ejercicios, ejecutado
+├── practica-integracion-funcional-rutas-y-enriquecimiento.ipynb       Cuaderno con los cuatro ejercicios, ejecutado
 ├── enunciado.md           Enunciado de la práctica
 ├── datos/                 Respuestas de UniProt, Reactome y g:Profiler (caché del cuaderno)
 ├── figuras/               Esquema de integración y figura del enriquecimiento
@@ -39,5 +39,5 @@ El enunciado está en [`enunciado.md`](enunciado.md).
 
 ```bash
 uv sync
-uv run jupyter lab ejercicios.ipynb
+uv run jupyter lab practica-integracion-funcional-rutas-y-enriquecimiento.ipynb
 ```
