@@ -4,6 +4,22 @@ Resolución de la Práctica de Aula 3.2 de la asignatura **Bioinformática**. Co
 
 El enunciado está en [`enunciado.md`](enunciado.md).
 
+## Estructura del repositorio
+
+```
+.
+├── ejercicios.ipynb       Cuaderno con los cuatro ejercicios, ejecutado
+├── enunciado.md           Enunciado de la práctica
+├── datos/                 Respuestas de UniProt, Reactome y g:Profiler (caché del cuaderno)
+├── figuras/               Esquema de integración y figura del enriquecimiento
+├── resultados/            Tablas CSV y conclusión final
+├── .python-version        Versión de Python
+├── LICENSE
+├── README.md
+├── pyproject.toml         Dependencias del proyecto
+└── uv.lock
+```
+
 ## Flujo de ramas
 
 - `main`: enunciado y configuración del proyecto.
