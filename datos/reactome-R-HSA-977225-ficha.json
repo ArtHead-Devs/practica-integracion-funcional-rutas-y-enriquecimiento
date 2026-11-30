@@ -1,0 +1,778 @@
+{
+ "dbId": 977225,
+ "displayName": "Amyloid fiber formation",
+ "stId": "R-HSA-977225",
+ "stIdVersion": "R-HSA-977225.8",
+ "isInDisease": false,
+ "isInferred": false,
+ "maxDepth": 2,
+ "name": [
+  "Amyloid fiber formation"
+ ],
+ "releaseDate": "2011-06-14",
+ "speciesName": "Homo sapiens",
+ "goBiologicalProcess": {
+  "dbId": 3132675,
+  "displayName": "amyloid fibril formation",
+  "accession": "1990000",
+  "databaseName": "GO",
+  "definition": "\"The generation of amyloid fibrils, insoluble fibrous protein aggregates exhibiting beta sheet structure, from proteins.\" [GOC:cvs, GOC:jj, GOC:ppm, GOC:sj, PMID:21148556, PMID:22817896, PMID:28937655, PMID:29654159]",
+  "name": "amyloid fibril formation",
+  "url": "https://www.ebi.ac.uk/QuickGO/term/GO:1990000",
+  "className": "GO_BiologicalProcess",
+  "schemaClass": "GO_BiologicalProcess"
+ },
+ "literatureReference": [
+  {
+   "dbId": 976859,
+   "displayName": "Aspects on human amyloid forms and their fibril polypeptides",
+   "title": "Aspects on human amyloid forms and their fibril polypeptides",
+   "journal": "FEBS J",
+   "pages": "5942-9",
+   "pubMedIdentifier": 16302959,
+   "volume": 272,
+   "year": 2005,
+   "url": "http://www.ncbi.nlm.nih.gov/pubmed/16302959",
+   "className": "LiteratureReference",
+   "schemaClass": "LiteratureReference"
+  }
+ ],
+ "species": [
+  {
+   "dbId": 48887,
+   "displayName": "Homo sapiens",
+   "name": [
+    "Homo sapiens",
+    "H. sapiens",
+    "Hs",
+    "human",
+    "man"
+   ],
+   "taxId": "9606",
+   "abbreviation": "HSA",
+   "className": "Species",
+   "schemaClass": "Species"
+  }
+ ],
+ "summation": [
+  {
+   "dbId": 976920,
+   "displayName": "Amyloid is a term used to describe deposits of fibrillar pro...",
+   "text": "Amyloid is a term used to describe deposits of fibrillar proteins, typically extracellular. The abnormal accumulation of amyloid, amyloidosis, is a term associated with tissue damage caused by amyloid deposition, seen in numerous diseases including neurodegenerative diseases such as Alzheimer's, Parkinson's and Huntington's. Amyloid deposits consist predominantly of amyloid fibrils, rigid, non-branching structures that form ordered assemblies, characteristically with a cross beta-sheet structure where the sheets run parallel to the direction of the fibril (Sawaya et al. 2007). Often the fibril has a left-handed twist (Nelson & Eisenberg 2006). At least 27 human proteins form amyloid fibrils (Sipe et al. 2010). Many of these proteins have non-pathological functions; the trigger that leads to abnormal aggregations differs between proteins and is not well understood but in many cases the peptides are abnormal fragments or mutant forms arising from polymorphisms, suggesting that the initial event may be aggregation of misfolded or unfolded peptides. Early studies of Amyloid-beta assembly led to a widely accepted model that assembly was a nucleation-dependent polymerization reaction (Teplow 1998) but it is now understood to be more complex, with multiple 'off-pathway' events leading to a variety of oligomeric structures in addition to fibrils (Roychaudhuri et al. 2008), though it is unclear whether these intermediate steps are required in vivo. An increasing body of evidence suggests that these oligomeric forms are primarily responsible for the neurotoxic effects of Amyloid-beta (Roychaudhuri et al. 2008), alpha-synuclein (Winner et al. 2011) and tau (Dance & Strobel 2009, Meraz-Rios et al. 2010). Amyloid oligomers are believed to have a common structural motif that is independent of the protein involved and not present in fibrils (Kayed et al. 2003). Conformation dependent, aggregation specific antibodies suggest that there are 3 general classes of amyloid oligomer structures (Glabe 2009) including annular structures which may be responsible for the widely reported membrane permeabilization effect of amyloid oligomers. Toxicity of amyloid oligomers preceeds the appearance of plaques in mouse models (Ferretti et al. 2011). <br>Fibrils are often associated with other molecules, notably heparan sulfate proteoglycans and Serum Amyloid P-component, which are universally associated and seem to stabilize fibrils, possibly by protecting them from degradation.",
+   "className": "Summation",
+   "schemaClass": "Summation"
+  }
+ ],
+ "reviewStatus": {
+  "dbId": 9821382,
+  "displayName": "five stars",
+  "definition": "externally reviewed",
+  "name": [
+   "five stars"
+  ],
+  "className": "ReviewStatus",
+  "schemaClass": "ReviewStatus"
+ },
+ "doi": "10.3180/r-hsa-977225.3",
+ "hasDiagram": true,
+ "hasEHLD": false,
+ "lastUpdatedDate": "2021-03-24",
+ "hasEvent": [
+  {
+   "dbId": 5658092,
+   "displayName": "SIAH1, SIAH2 bind SNCAIP",
+   "stId": "R-HSA-5658092",
+   "stIdVersion": "R-HSA-5658092.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SIAH1, SIAH2 bind SNCAIP"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5667107,
+   "displayName": "SIAH1, SIAH2 ubiquitinate SNCAIP",
+   "stId": "R-HSA-5667107",
+   "stIdVersion": "R-HSA-5667107.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SIAH1, SIAH2 ubiquitinate SNCAIP"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5658574,
+   "displayName": "PARK2 binds SNCAIP",
+   "stId": "R-HSA-5658574",
+   "stIdVersion": "R-HSA-5658574.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PARK2 binds SNCAIP"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5667111,
+   "displayName": "PARK2 K63-Ubiquitinates SNCAIP",
+   "stId": "R-HSA-5667111",
+   "stIdVersion": "R-HSA-5667111.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PARK2 K63-Ubiquitinates SNCAIP"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5658496,
+   "displayName": "SIAH1:UBE2L6:Ubiquitin binds SNCA",
+   "stId": "R-HSA-5658496",
+   "stIdVersion": "R-HSA-5658496.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SIAH1:UBE2L6:Ubiquitin binds SNCA"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5660753,
+   "displayName": "SIAH1:UBE2L6:Ubiquitin ubiquitinates SNCA",
+   "stId": "R-HSA-5660753",
+   "stIdVersion": "R-HSA-5660753.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SIAH1:UBE2L6:Ubiquitin ubiquitinates SNCA"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5660757,
+   "displayName": "Ub-SNCA dissociates from the conjugating enzyme",
+   "stId": "R-HSA-5660757",
+   "stIdVersion": "R-HSA-5660757.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Ub-SNCA dissociates from the conjugating enzyme"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "uncertain",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5661157,
+   "displayName": "USP9X binds Ub-SNCA",
+   "stId": "R-HSA-5661157",
+   "stIdVersion": "R-HSA-5661157.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "USP9X binds Ub-SNCA"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5660752,
+   "displayName": "USP9X deubiquitinates Ub-SNCA",
+   "stId": "R-HSA-5660752",
+   "stIdVersion": "R-HSA-5660752.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "USP9X deubiquitinates Ub-SNCA"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5661161,
+   "displayName": "USP9X:SNCA dissociates",
+   "stId": "R-HSA-5661161",
+   "stIdVersion": "R-HSA-5661161.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "USP9X:SNCA dissociates"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "dissociation",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5658104,
+   "displayName": "SNCAIP binds alpha-synuclein",
+   "stId": "R-HSA-5658104",
+   "stIdVersion": "R-HSA-5658104.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SNCAIP binds alpha-synuclein"
+   ],
+   "releaseDate": "2015-12-15",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 976723,
+   "displayName": "Serum amyloid P-component forms homopentamers",
+   "stId": "R-HSA-976723",
+   "stIdVersion": "R-HSA-976723.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Serum amyloid P-component forms homopentamers"
+   ],
+   "releaseDate": "2011-06-14",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5693001,
+   "displayName": "NAT8,8B acetylate BACE1",
+   "stId": "R-HSA-5693001",
+   "stIdVersion": "R-HSA-5693001.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "NAT8,8B acetylate BACE1"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5693071,
+   "displayName": "BACE1 translocates from ER lumen to Golgi apparatus",
+   "stId": "R-HSA-5693071",
+   "stIdVersion": "R-HSA-5693071.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BACE1 translocates from ER lumen to Golgi apparatus"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5693081,
+   "displayName": "FURIN cleaves 7K-BACE1 to 7K-BACE1(46-501)",
+   "stId": "R-HSA-5693081",
+   "stIdVersion": "R-HSA-5693081.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "FURIN cleaves 7K-BACE1 to 7K-BACE1(46-501)"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5693092,
+   "displayName": "Unknown deacetylase deacetylates 7K-BACE1(46-501)",
+   "stId": "R-HSA-5693092",
+   "stIdVersion": "R-HSA-5693092.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Unknown deacetylase deacetylates 7K-BACE1(46-501)"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5693086,
+   "displayName": "BACE1(46-501) translocates from Golgi lumen to plasma membrane",
+   "stId": "R-HSA-5693086",
+   "stIdVersion": "R-HSA-5693086.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BACE1(46-501) translocates from Golgi lumen to plasma membrane"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 5692934,
+   "displayName": "BACE1 binds GGA1,2,3",
+   "stId": "R-HSA-5692934",
+   "stIdVersion": "R-HSA-5692934.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BACE1 binds GGA1,2,3"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5692941,
+   "displayName": "BACE1:GGA1,2,3 translocates from plasma membrane to endosome",
+   "stId": "R-HSA-5692941",
+   "stIdVersion": "R-HSA-5692941.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BACE1:GGA1,2,3 translocates from plasma membrane to endosome"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "dissociation",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 5692495,
+   "displayName": "BACE1 cleaves APP(18-770) to APP(18-671) and APP(672-770)",
+   "stId": "R-HSA-5692495",
+   "stIdVersion": "R-HSA-5692495.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BACE1 cleaves APP(18-770) to APP(18-671) and APP(672-770)"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 9010096,
+   "displayName": "Gamma-secretase cleaves APP(672-770) to APP(672-711) and APP(672-713)",
+   "stId": "R-HSA-9010096",
+   "stIdVersion": "R-HSA-9010096.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Gamma-secretase cleaves APP(672-770) to APP(672-711) and APP(672-713)",
+    "Gamma secretase cleaves APPs-beta to Abeta-40 and Abeta-42"
+   ],
+   "releaseDate": "2018-09-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6783332,
+   "displayName": "APP(672-713),APP(672-711) translocate from endosome lumen to extracellular region",
+   "stId": "R-HSA-6783332",
+   "stIdVersion": "R-HSA-6783332.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "APP(672-713),APP(672-711) translocate from endosome lumen to extracellular region"
+   ],
+   "releaseDate": "2015-09-22",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 8871494,
+   "displayName": "SORL1 binds APP(18-770)",
+   "stId": "R-HSA-8871494",
+   "stIdVersion": "R-HSA-8871494.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SORL1 binds APP(18-770)"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8871506,
+   "displayName": "SORL1 transports APP(18-770) from endosome lumen to Golgi lumen",
+   "stId": "R-HSA-8871506",
+   "stIdVersion": "R-HSA-8871506.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "SORL1 transports APP(18-770) from endosome lumen to Golgi lumen"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 977136,
+   "displayName": "Amyloid precursor proteins form ordered fibrils",
+   "stId": "R-HSA-977136",
+   "stIdVersion": "R-HSA-977136.4",
+   "isInDisease": true,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Amyloid precursor proteins form ordered fibrils"
+   ],
+   "releaseDate": "2011-06-14",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Polymerisation"
+  },
+  {
+   "dbId": 976734,
+   "displayName": "Amyloid fibrils have additional components",
+   "stId": "R-HSA-976734",
+   "stIdVersion": "R-HSA-976734.4",
+   "isInDisease": true,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Amyloid fibrils have additional components"
+   ],
+   "releaseDate": "2011-06-14",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 976817,
+   "displayName": "Formation of serum amyloid P decamer",
+   "stId": "R-HSA-976817",
+   "stIdVersion": "R-HSA-976817.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Formation of serum amyloid P decamer"
+   ],
+   "releaseDate": "2011-06-14",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 977224,
+   "displayName": "Serum amyloid P binds DNA and chromatin",
+   "stId": "R-HSA-977224",
+   "stIdVersion": "R-HSA-977224.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Serum amyloid P binds DNA and chromatin"
+   ],
+   "releaseDate": "2011-06-14",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8932599,
+   "displayName": "CALB1 binds 4xCa2+",
+   "stId": "R-HSA-8932599",
+   "stIdVersion": "R-HSA-8932599.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "CALB1 binds 4xCa2+"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 9010113,
+   "displayName": "ADAM10:Zn2+ binds TSPANs",
+   "stId": "R-HSA-9010113",
+   "stIdVersion": "R-HSA-9010113.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "ADAM10:Zn2+ binds TSPANs"
+   ],
+   "releaseDate": "2018-09-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 9010074,
+   "displayName": "ADAM10:Zn2+:TSPANs translocates from ER lumen to plasma membrane",
+   "stId": "R-HSA-9010074",
+   "stIdVersion": "R-HSA-9010074.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "ADAM10:Zn2+:TSPANs translocates from ER lumen to plasma membrane"
+   ],
+   "releaseDate": "2018-09-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 9010034,
+   "displayName": "ADAM10:Zn2+:TSPANs cleaves APP(18-770)",
+   "stId": "R-HSA-9010034",
+   "stIdVersion": "R-HSA-9010034.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "ADAM10:Zn2+:TSPANs cleaves APP(18-770)"
+   ],
+   "releaseDate": "2018-09-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "transition",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 9010091,
+   "displayName": "APP translocates from plasma membrane to endosome lumen",
+   "stId": "R-HSA-9010091",
+   "stIdVersion": "R-HSA-9010091.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "APP translocates from plasma membrane to endosome lumen"
+   ],
+   "releaseDate": "2018-09-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    977225
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  }
+ ],
+ "schemaClass": "Pathway",
+ "className": "Pathway"
+}
