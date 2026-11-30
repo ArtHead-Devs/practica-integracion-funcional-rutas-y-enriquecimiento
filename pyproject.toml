@@ -1,0 +1,20 @@
+[project]
+name = "practica-integracion-funcional-rutas-y-enriquecimiento"
+version = "0.1.0"
+description = "Practica de Aula 3.2: integracion funcional, rutas y enriquecimiento (lisozima C humana, Reactome y g:Profiler)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "pandas>=2.2",
+    "requests>=2.32",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29",
+    "nbclient>=0.10",
+    "nbconvert>=7.16",
+    "nbformat>=5.10",
+    "jupyterlab>=4.2",
+]
