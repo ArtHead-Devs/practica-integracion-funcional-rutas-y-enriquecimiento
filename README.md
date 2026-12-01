@@ -14,7 +14,8 @@ Resolución de la Práctica de Aula 3.2 de la asignatura **Bioinformática**. Co
 | 1 | Continuación del caso y consulta de rutas | Comprueba que `PROTEINA_X` es idéntica a la entrada `P61626`, resume su anotación en UniProtKB (función, localización, términos GO y dominios) y consulta en Reactome sus rutas, con proceso principal, entidades relacionadas y evidencia |
 | 2 | Integración funcional | Construye la tabla funcional integrada (fuente y evidencia de cada nivel) y el esquema gen/proteína → función molecular → proceso biológico → ruta → contexto funcional |
 | 3 | Interpretación de enriquecimiento | Hace el enriquecimiento de una lista de genes con g:Profiler, comprueba a mano el p-valor del término principal, analiza los genes que contribuyen y la redundancia entre términos, rellena la tabla del enunciado y responde las cinco preguntas |
-| 4 | Entregable final | Conclusión final de 200 a 250 palabras |
+
+Al final del cuaderno está la conclusión final de 200 a 250 palabras que pide el enunciado.
 
 ## Estructura del repositorio
 
@@ -28,7 +29,7 @@ Resolución de la Práctica de Aula 3.2 de la asignatura **Bioinformática**. Co
 │   ├── tabla-funcional-integrada.csv   Tabla funcional integrada (ejercicio 2)
 │   ├── enriquecimiento-gprofiler.csv   Todos los términos significativos (ejercicio 3)
 │   ├── tabla-enriquecimiento.csv       Tabla de tres filas del enunciado (ejercicio 3)
-│   └── conclusion.txt                  Conclusión final en texto plano (ejercicio 4)
+│   └── conclusion.txt                  Conclusión final en texto plano
 ├── figuras/               Esquema de integración y figura del enriquecimiento
 ├── .gitignore
 ├── .python-version        Versión de Python
@@ -86,9 +87,9 @@ Las consultas a las API solo se hacen si el fichero correspondiente no existe en
 - **Redundancia.** Se mide con el índice de Jaccard entre los genes de cada par de términos. Los 364 términos significativos se reparten en solo 60 conjuntos de genes distintos.
 - **Limitación principal.** La lista se eligió conociendo el caso, así que el enriquecimiento en inmunidad innata es en parte circular. Además, LYZ aparece solo en el 8,5 % de los términos significativos.
 
-### Ejercicio 4
+### Conclusión final y exposición
 
-- **Exposición.** El enunciado incluye la preparación de una exposición oral y su material de apoyo. Es una tarea aparte, así que no se incluye en esta entrega.
+- **Exposición.** El enunciado incluye la preparación de una exposición oral y su material de apoyo. La profesora indicó que no se realiza, así que no se incluye.
 - **Conclusión.** Está redactada en una celda de texto del cuaderno, con las cifras obtenidas en los ejercicios anteriores (220 palabras). La misma conclusión está en `resultados/conclusion.txt`; es un fichero escrito a mano, así que el cuaderno no lo regenera.
 
 ## Licencia
