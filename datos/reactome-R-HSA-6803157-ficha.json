@@ -1,0 +1,1091 @@
+{
+ "dbId": 6803157,
+ "displayName": "Antimicrobial peptides",
+ "stId": "R-HSA-6803157",
+ "stIdVersion": "R-HSA-6803157.4",
+ "isInDisease": false,
+ "isInferred": false,
+ "maxDepth": 4,
+ "name": [
+  "Antimicrobial peptides"
+ ],
+ "releaseDate": "2016-09-19",
+ "speciesName": "Homo sapiens",
+ "goBiologicalProcess": {
+  "dbId": 2857,
+  "displayName": "antimicrobial humoral response",
+  "accession": "0019730",
+  "databaseName": "GO",
+  "definition": "\"An immune response against microbes mediated through a body fluid. Examples of this process are seen in the antimicrobial humoral response of Drosophila melanogaster and Mus musculus.\" [GOC:curators, GOC:mtg_sensu]",
+  "name": "antimicrobial humoral response",
+  "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0019730",
+  "className": "GO_BiologicalProcess",
+  "schemaClass": "GO_BiologicalProcess"
+ },
+ "literatureReference": [
+  {
+   "dbId": 6807589,
+   "displayName": "Mechanisms of antimicrobial peptide action and resistance",
+   "title": "Mechanisms of antimicrobial peptide action and resistance",
+   "journal": "Pharmacol. Rev.",
+   "pages": "27-55",
+   "pubMedIdentifier": 12615953,
+   "volume": 55,
+   "year": 2003,
+   "url": "http://www.ncbi.nlm.nih.gov/pubmed/12615953",
+   "className": "LiteratureReference",
+   "schemaClass": "LiteratureReference"
+  },
+  {
+   "dbId": 8856985,
+   "displayName": "Antimicrobial peptides",
+   "title": "Antimicrobial peptides",
+   "journal": "Pharmaceuticals (Basel)",
+   "pages": "1543-75",
+   "pubMedIdentifier": 24287494,
+   "volume": 6,
+   "year": 2013,
+   "url": "http://www.ncbi.nlm.nih.gov/pubmed/24287494",
+   "className": "LiteratureReference",
+   "schemaClass": "LiteratureReference"
+  }
+ ],
+ "orthologousEvent": [
+  {
+   "dbId": 10119218,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-MMU-6803157",
+   "stIdVersion": "R-MMU-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Mus musculus",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 11171206,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-PFA-6803157",
+   "stIdVersion": "R-PFA-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Plasmodium falciparum",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10260540,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-RNO-6803157",
+   "stIdVersion": "R-RNO-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Rattus norvegicus",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10367783,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-CFA-6803157",
+   "stIdVersion": "R-CFA-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Canis familiaris",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10482643,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-BTA-6803157",
+   "stIdVersion": "R-BTA-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Bos taurus",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10595954,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-SSC-6803157",
+   "stIdVersion": "R-SSC-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Sus scrofa",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10688440,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-DRE-6803157",
+   "stIdVersion": "R-DRE-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Danio rerio",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10769707,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-XTR-6803157",
+   "stIdVersion": "R-XTR-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Xenopus tropicalis",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10867451,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-GGA-6803157",
+   "stIdVersion": "R-GGA-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 4,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Gallus gallus",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 10953135,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-DME-6803157",
+   "stIdVersion": "R-DME-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Drosophila melanogaster",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 11036240,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-CEL-6803157",
+   "stIdVersion": "R-CEL-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Caenorhabditis elegans",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 11091849,
+   "displayName": "Antimicrobial peptides",
+   "stId": "R-DDI-6803157",
+   "stIdVersion": "R-DDI-6803157.1",
+   "isInDisease": false,
+   "isInferred": true,
+   "maxDepth": 3,
+   "name": [
+    "Antimicrobial peptides"
+   ],
+   "releaseDate": "2026-09-16",
+   "speciesName": "Dictyostelium discoideum",
+   "inferredFrom": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  }
+ ],
+ "species": [
+  {
+   "dbId": 48887,
+   "displayName": "Homo sapiens",
+   "name": [
+    "Homo sapiens",
+    "H. sapiens",
+    "Hs",
+    "human",
+    "man"
+   ],
+   "taxId": "9606",
+   "abbreviation": "HSA",
+   "className": "Species",
+   "schemaClass": "Species"
+  }
+ ],
+ "summation": [
+  {
+   "dbId": 6807570,
+   "displayName": "Antimicrobial peptides (AMPs) are small molecular weight pro...",
+   "text": "Antimicrobial peptides (AMPs) are small molecular weight proteins with broad spectrum of antimicrobial activity against bacteria, viruses, and fungi (Zasloff M 2002; Radek K & Gallo R 2007). The majority of known AMPs are cationic peptides with common structural characteristics where domains of hydrophobic and cationic amino acids are spatially arranged into an amphipathic design, which facilitates their interaction with bacterial membranes (Shai Y 2002; Yeaman MR & Yount NY 2003; Brown KL & Hancock RE 2006; Dennison SR et al. 2005; Zelezetsky I & Tossi A 2006). It is generally excepted that the electrostatic interaction facilitates the initial binding of the positively charged peptides to the negatively charged bacterial membrane. Moreover, the structural amphiphilicity of AMPs is thought to promote their integration into lipid bilayers of pathogenic cells, leading to membrane disintegration and finally to the microbial cell death. In addition to cationic AMPs a few anionic antimicrobial peptides have been found in humans, however their mechanism of action remains to be clarified (Lai Y et al. 2007; Harris F et al. 2009; Paulmann M et al. 2012). Besides the direct neutralizing effects on bacteria AMPs may modulate cells of the adaptive immunity (neutrophils, T-cells, macrophages) to control inflammation and/or to increase bacterial clearance.<p>AMPs have also been referred to as cationic host defense peptides, anionic antimicrobial peptides/proteins, cationic amphipathic peptides, cationic AMPs, host defense peptides and alpha-helical antimicrobial peptides (Brown KL & Hancock RE 2006; Harris F et al. 2009; Groenink J et al. 1999; Bradshaw J 2003; Riedl S et al. 2011; Huang Y et al. 2010).<p>The Reactome module describes the interaction events of various types of human AMPs, such as cathelicidin, histatins and neutrophil serine proteases, with conserved patterns of microbial membranes at the host-pathogen interface. The module includes also proteolytic processing events for dermcidin (DCD) and cathelicidin (CAMP) that become functional upon cleavage. In addition, the module highlights an AMP-associated ability of the host to control metal quota at inflammation sites to influence host-pathogen interactions.  ",
+   "className": "Summation",
+   "schemaClass": "Summation"
+  }
+ ],
+ "reviewStatus": {
+  "dbId": 9821382,
+  "displayName": "five stars",
+  "definition": "externally reviewed",
+  "name": [
+   "five stars"
+  ],
+  "className": "ReviewStatus",
+  "schemaClass": "ReviewStatus"
+ },
+ "doi": "10.3180/R-HSA-6803157.1",
+ "hasDiagram": true,
+ "hasEHLD": false,
+ "lastUpdatedDate": "2018-12-13",
+ "hasEvent": [
+  {
+   "dbId": 1461973,
+   "displayName": "Defensins",
+   "stId": "R-HSA-1461973",
+   "stIdVersion": "R-HSA-1461973.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 3,
+   "name": [
+    "Defensins"
+   ],
+   "releaseDate": "2011-12-06",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "lastUpdatedDate": "2016-12-21",
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 6801687,
+   "displayName": "PRTN3 cleaves CAMP(31-170) to generate CAMP(134-170)",
+   "stId": "R-HSA-6801687",
+   "stIdVersion": "R-HSA-6801687.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PRTN3 cleaves CAMP(31-170) to generate CAMP(134-170)"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 1222685,
+   "displayName": "Cathelicidin LL-37 binds to bacterial cell wall",
+   "stId": "R-HSA-1222685",
+   "stIdVersion": "R-HSA-1222685.5",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Cathelicidin LL-37 binds to bacterial cell wall"
+   ],
+   "releaseDate": "2012-06-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6802999,
+   "displayName": "DCD is processed into DCD(63-110)",
+   "stId": "R-HSA-6802999",
+   "stIdVersion": "R-HSA-6802999.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "DCD is processed into DCD(63-110)"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6803060,
+   "displayName": "DCD(63-110) is processed to DCD(63-109)",
+   "stId": "R-HSA-6803060",
+   "stIdVersion": "R-HSA-6803060.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "DCD(63-110) is processed to DCD(63-109)"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6803047,
+   "displayName": "DCD peptide binds bacterial membrane phospholipids",
+   "stId": "R-HSA-6803047",
+   "stIdVersion": "R-HSA-6803047.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "DCD peptide binds bacterial membrane phospholipids"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6803104,
+   "displayName": "DCD forms oligomeric complex",
+   "stId": "R-HSA-6803104",
+   "stIdVersion": "R-HSA-6803104.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "DCD forms oligomeric complex"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6789072,
+   "displayName": "PGLYRP1 binds bacterial peptidoglycan",
+   "stId": "R-HSA-6789072",
+   "stIdVersion": "R-HSA-6789072.5",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PGLYRP1 binds bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6799981,
+   "displayName": "PGLYRP2 binds bacterial peptidoglycan",
+   "stId": "R-HSA-6799981",
+   "stIdVersion": "R-HSA-6799981.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PGLYRP2 binds bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6799977,
+   "displayName": "PGLYRP2 hydrolyzes bacterial peptidoglycan",
+   "stId": "R-HSA-6799977",
+   "stIdVersion": "R-HSA-6799977.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PGLYRP2 hydrolyzes bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6799959,
+   "displayName": "PGLYRP3,4 binds bacterial peptidoglycan",
+   "stId": "R-HSA-6799959",
+   "stIdVersion": "R-HSA-6799959.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PGLYRP3,4 binds bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6801766,
+   "displayName": "Trypsin cleaves REG3A or REG3G to generate REG3A,G(38-175)",
+   "stId": "R-HSA-6801766",
+   "stIdVersion": "R-HSA-6801766.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "Trypsin cleaves REG3A or REG3G to generate REG3A,G(38-175)"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6801808,
+   "displayName": "REG3A,REG3G binds bacterial peptidoglycan",
+   "stId": "R-HSA-6801808",
+   "stIdVersion": "R-HSA-6801808.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "REG3A,REG3G binds bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6801776,
+   "displayName": "REG3A binds bacterial phospholipids",
+   "stId": "R-HSA-6801776",
+   "stIdVersion": "R-HSA-6801776.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "REG3A binds bacterial phospholipids"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6801762,
+   "displayName": "REG3A oligomerize to form a pore complex",
+   "stId": "R-HSA-6801762",
+   "stIdVersion": "R-HSA-6801762.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "REG3A oligomerize to form a pore complex"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6804527,
+   "displayName": "INTL1 binds bacterial glycans",
+   "stId": "R-HSA-6804527",
+   "stIdVersion": "R-HSA-6804527.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "INTL1 binds bacterial glycans"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6803063,
+   "displayName": "RNASEs bind bacterial LPS, PGN",
+   "stId": "R-HSA-6803063",
+   "stIdVersion": "R-HSA-6803063.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "RNASEs bind bacterial LPS, PGN"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8948027,
+   "displayName": "RNASEs bind bacterial phospholipids",
+   "stId": "R-HSA-8948027",
+   "stIdVersion": "R-HSA-8948027.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "RNASEs bind bacterial phospholipids"
+   ],
+   "releaseDate": "2016-12-12",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6806732,
+   "displayName": "GNLY binds the bacterial cell surface",
+   "stId": "R-HSA-6806732",
+   "stIdVersion": "R-HSA-6806732.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "GNLY binds the bacterial cell surface"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6807565,
+   "displayName": "GNLY is transferred to the phagosome",
+   "stId": "R-HSA-6807565",
+   "stIdVersion": "R-HSA-6807565.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "GNLY is transferred to the phagosome"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6807578,
+   "displayName": "GNLY binds the bacterial cell surface in the phagosome",
+   "stId": "R-HSA-6807578",
+   "stIdVersion": "R-HSA-6807578.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "GNLY binds the bacterial cell surface in the phagosome"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6807144,
+   "displayName": "HTN1,HTN3 or HTN5 binds the bacterial anionic surface ",
+   "stId": "R-HSA-6807144",
+   "stIdVersion": "R-HSA-6807144.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "HTN1,HTN3 or HTN5 binds the bacterial anionic surface "
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6807581,
+   "displayName": "HTN5, (HTN1, HTN3) binds fungal SSA1/SSA2",
+   "stId": "R-HSA-6807581",
+   "stIdVersion": "R-HSA-6807581.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "HTN5, (HTN1, HTN3) binds fungal SSA1/SSA2"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6807585,
+   "displayName": "BPI binds LPS on the bacterial surface",
+   "stId": "R-HSA-6807585",
+   "stIdVersion": "R-HSA-6807585.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BPI binds LPS on the bacterial surface"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6808566,
+   "displayName": "CHGA-derived peptide binds the bacterial cell surface",
+   "stId": "R-HSA-6808566",
+   "stIdVersion": "R-HSA-6808566.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "CHGA-derived peptide binds the bacterial cell surface"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6810724,
+   "displayName": "PI3 binds the bacterial surface",
+   "stId": "R-HSA-6810724",
+   "stIdVersion": "R-HSA-6810724.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PI3 binds the bacterial surface"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6809521,
+   "displayName": "BPIF binds bacteria",
+   "stId": "R-HSA-6809521",
+   "stIdVersion": "R-HSA-6809521.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "BPIF binds bacteria"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6813626,
+   "displayName": "LEAP2 binds bacteria",
+   "stId": "R-HSA-6813626",
+   "stIdVersion": "R-HSA-6813626.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "LEAP2 binds bacteria"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6810643,
+   "displayName": "EPPIN protein complex binds bacteria",
+   "stId": "R-HSA-6810643",
+   "stIdVersion": "R-HSA-6810643.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "EPPIN protein complex binds bacteria"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8862300,
+   "displayName": "LYZ binds bacterial peptidoglycan",
+   "stId": "R-HSA-8862300",
+   "stIdVersion": "R-HSA-8862300.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "LYZ binds bacterial peptidoglycan"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8862320,
+   "displayName": "LYZ hydrolyzes peptidoglycans in the bacterial cell wall",
+   "stId": "R-HSA-8862320",
+   "stIdVersion": "R-HSA-8862320.4",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "LYZ hydrolyzes peptidoglycans in the bacterial cell wall",
+    "LYZ hydrolyzes beta 1->4 linkages of between GlcNAc and MurNAc"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "omitted",
+   "className": "Reaction",
+   "schemaClass": "BlackBoxEvent"
+  },
+  {
+   "dbId": 6813659,
+   "displayName": "ELANE, CTSG or PRTN3 binds bacteria",
+   "stId": "R-HSA-6813659",
+   "stIdVersion": "R-HSA-6813659.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "ELANE, CTSG or PRTN3 binds bacteria",
+    "Elastase, Proteinase 3, or Cathepsin G binds bacteria"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 8862771,
+   "displayName": "PLA2G2A binds bacterial phospholipids",
+   "stId": "R-HSA-8862771",
+   "stIdVersion": "R-HSA-8862771.2",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 1,
+   "name": [
+    "PLA2G2A binds bacterial phospholipids"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "isChimeric": false,
+   "category": "binding",
+   "className": "Reaction",
+   "schemaClass": "Reaction"
+  },
+  {
+   "dbId": 6799990,
+   "displayName": "Metal sequestration by antimicrobial proteins",
+   "stId": "R-HSA-6799990",
+   "stIdVersion": "R-HSA-6799990.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 2,
+   "name": [
+    "Metal sequestration by antimicrobial proteins"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "hasDiagram": false,
+   "hasEHLD": false,
+   "lastUpdatedDate": "2016-12-21",
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  },
+  {
+   "dbId": 6803544,
+   "displayName": "Ion influx/efflux at host-pathogen interface",
+   "stId": "R-HSA-6803544",
+   "stIdVersion": "R-HSA-6803544.3",
+   "isInDisease": false,
+   "isInferred": false,
+   "maxDepth": 2,
+   "name": [
+    "Ion influx/efflux at host-pathogen interface"
+   ],
+   "releaseDate": "2016-09-19",
+   "speciesName": "Homo sapiens",
+   "eventOf": [
+    6803157
+   ],
+   "hasDiagram": false,
+   "hasEHLD": false,
+   "lastUpdatedDate": "2018-12-13",
+   "schemaClass": "Pathway",
+   "className": "Pathway"
+  }
+ ],
+ "schemaClass": "Pathway",
+ "className": "Pathway"
+}

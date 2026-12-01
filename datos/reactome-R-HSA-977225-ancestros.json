@@ -1,0 +1,44 @@
+[
+ [
+  {
+   "dbId": 977225,
+   "displayName": "Amyloid fiber formation",
+   "stId": "R-HSA-977225",
+   "name": [
+    "Amyloid fiber formation"
+   ],
+   "stIdVersion": "R-HSA-977225.8",
+   "oldStId": "REACT_75925",
+   "schemaClass": "Pathway",
+   "doi": "10.3180/r-hsa-977225.3",
+   "speciesName": "Homo sapiens",
+   "releaseDate": "2011-06-14",
+   "hasDiagram": true,
+   "hasEHLD": false,
+   "diagramWidth": 1645,
+   "diagramHeight": 1159,
+   "inferred": false,
+   "inDisease": false
+  },
+  {
+   "dbId": 392499,
+   "displayName": "Metabolism of proteins",
+   "stId": "R-HSA-392499",
+   "name": [
+    "Metabolism of proteins"
+   ],
+   "stIdVersion": "R-HSA-392499.13",
+   "oldStId": "REACT_17015",
+   "schemaClass": "TopLevelPathway",
+   "speciesName": "Homo sapiens",
+   "releaseDate": "2009-04-01",
+   "releaseStatus": "UPDATED",
+   "hasDiagram": true,
+   "hasEHLD": true,
+   "diagramWidth": 571,
+   "diagramHeight": 322,
+   "inferred": false,
+   "inDisease": false
+  }
+ ]
+]

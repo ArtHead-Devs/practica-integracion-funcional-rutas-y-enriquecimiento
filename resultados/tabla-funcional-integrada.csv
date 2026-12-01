@@ -1,0 +1,7 @@
+Nivel,Elemento,Fuente,Evidencia
+Gen / proteína,LYZ / Lysozyme C (P61626),UniProtKB,UniProtKB reviewed (Swiss-Prot): entrada revisada
+Función molecular,lysozyme activity (GO:0003796); dominio lisozima tipo C (IPR001916),GO + InterPro,IBA: Inferida por homología
+Proceso biológico,defense response to Gram-positive bacterium (GO:0050830),GO,IDA: Experimental
+Ruta,Antimicrobial peptides (R-HSA-6803157); Neutrophil degranulation (R-HSA-6798695),Reactome,"Curada, con referencias bibliográficas"
+Contexto funcional,Inmunidad innata: gránulos azurófilos de neutrófilos y espacio extracelular (secretada),Reactome + UniProt + GO,TAS: Afirmación de autor trazable
+Contexto patológico,"Amyloidosis, hereditary systemic 5 (AMYLD5); ruta Amyloid fiber formation",UniProtKB + Reactome,Variantes descritas en pacientes
